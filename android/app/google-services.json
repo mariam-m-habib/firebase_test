@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "267705092433",
+    "project_id": "depi-project-7f5b4",
+    "storage_bucket": "depi-project-7f5b4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:267705092433:android:f7285ac824cd5d6ceeab70",
+        "android_client_info": {
+          "package_name": "com.example.firebase_test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuaq54-ofEI6JaryGgwFoOgj0w8tYuiqw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
